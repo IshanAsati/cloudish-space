@@ -1,0 +1,112 @@
+67.cloudish.space
+  url: http://67.cloudish.space/
+  status: 500
+  title: Fastly error: unknown domain 67.cloudish.space
+  description: 
+  excerpt: Fastly error: unknown domain: 67.cloudish.space. Please check that this domain has been added to a service. Details: cache-del-vibw2260023-DEL (151.101.67.52)
+
+account.cloudish.space
+  url: https://account.cloudish.space/authentication/login?client_id=09204bff-66f9-44a4-bafb-66fc699c143f&locale=en-IN&redirect_uri=%2Fauthentication%2Foauth%2Fauthorize%3Fclient_id%3D09204bff-66f9-44a4-bafb-66fc699c143f%26locale%3Den-IN%26nonce%3D007a2b82-2427-440a-a98e-6d94c3d357a7%26redirect_uri%3Dhttps%253A%252F%252Faccount.cloudish.space%252Fcallback%26response_type%3Dcode%26scope%3Dopenid%2Bemail%2Bcustomer-account-api%253Afull%26state%3DhWNCU5ifYztEO0ZC75K2kLeE
+  status: 200
+  title: 
+  description: 
+
+betterchess.cloudish.space
+  url: https://betterchess.cloudish.space/
+  status: 200
+  title: Chess Architect 5.0 - Chess Mastery Hub
+  description: Chess Architect 5.0 - The ultimate chess training hub integrating the One-Third Rule, Woodpecker cycles, and Engine Science.
+
+blog.cloudish.space
+  url: https://blog.cloudish.space/
+  status: 200
+  title: Intro To Stupidity
+  description: This is my blog.
+  headings: Ishan Asati, Recent Posts
+  excerpt: Ishan Asati home blog ya like jazz? January 14, 2026 why i vibe code js read the damn blog GitHub © 2026 Ishan Asati. MIT Licensed
+
+calendar.cloudish.space
+  url: https://calendar.cloudish.space/
+  status: 200
+  title: ClassSync
+  description: Shared academic calendar for students
+  excerpt: Loading ClassSync...
+
+ishan.cloudish.space
+  url: https://ishan.cloudish.space/
+  status: 200
+  title: Ishan Asati
+  description: 
+  headings: Hello, I'm Ishan Asati
+  excerpt: 15 years old from Delhi Welcome to my website!
+
+os.cloudish.space
+  url: https://os.cloudish.space/
+  status: 200
+  title: Student OS
+  description: Your AI-powered study command center
+  headings: Your brain,, supercharged., Six tools. One platform., Up and running in minutes., $0.
+  excerpt: Student OS Features How it works Free forever Sign in Get started AI-powered study platform · Free forever Student OS gives you AI tutoring, smart planners, Notion-style notes, and a focus timer — all in one place. Built for high school. Free forever. Start for free Sign in No credit card Free forever AI-powered app.studentos.io/dashboard Due this week 5 tasks Study streak 7 days 🔥 AI sessions 24 today Upcoming Math Exam Tomorrow History Essay Friday Physics Lab Monday AI Tutor How can I help you study today? Explain photosynthesis Plants convert sunlight into glucose via chlorophyll... 0 AI-powered tools $ 0 $ Cost — free forever 0 min Setup time 0 % Built for students Everything you need Every feature a high-school student needs — powered by AI, free forever. AI Tutor Ask anything. Understand everything. Your personal AI tutor is available 24/7. Get instant step-by-step explanations, concept breakdowns, and practice problems for any subject — Math, Science, History, English. Instant concept explanations Step-by-step problem solving Homework help in seconds Hey! What do you need help with today? Can you explain Newton's 2nd law? Of course! F = ma means force equals mass times acce
+
+packitup.cloudish.space
+  url: https://packitup.cloudish.space/
+  status: 200
+  title: PackRight • Smart School Bag Planner
+  description: 
+  headings: 🎒 PackRight
+  excerpt: Never forget your school books again 📅 Today ⚙️ Settings 📝 Notes for Today 📚 Books packed for today 0 / 0 ➕ Add Book 📚 My Books ✓ All ○ None 📚 No books in your list. Add books via Settings! ⚙️ Settings 📚 Manage Books Add or import your complete list of school books. One book per line. 📥 Import Books �️ Clear All Books 🎨 Preferences Show book icons Save packing for future days Show empty days 📤 Export & Backup Download your book list and packing schedule 📤 Export All Data 📋 Copy List ✓ Done 🔄 Reset All
+
+polls.cloudish.space
+  url: https://polls.cloudish.space/
+  status: 200
+  title: Class Polls - Real-time Polling
+  description: 
+
+property.cloudish.space
+  url: https://property.cloudish.space/
+  status: 200
+  title: Premium Property Listing | Luxury Residential Rental
+  description: 
+
+studyflow.cloudish.space
+  url: https://studyflow.cloudish.space/
+  status: 200
+  title: StudyFlow
+  description: StudyFlow - Track and improve your study habits
+
+testshop.cloudish.space
+  url: https://testshop.cloudish.space/
+  status: 200
+  title: SOLELY — Wear Your Art 🎨
+  description: 
+  headings: Your, photo., art., Your tee., It's actually
+  excerpt: SOLELY ✦ How it works Styles Shop Order Now 🎨 🎉 Custom Tees that actually slap Send us any image , pick an illustration style, and we'll turn it into a fire tee — printed and shipped straight to your door. 🔥 Start Custom Order 🎨 Browse Drops 👕 500+ Happy customers 6+ Art styles 3–5 Days to door SOLELY 🎨 YOUR ART HERE CUSTOM · PRINT · SHIP · ART · 🐶 ✓ Approved ✨ 🌟 💫 Custom Illustrations Anime Style Your Pet on a Tee Vintage Collage Watercolor Vibes Ships Pan-India Premium Cotton Preview Before Print Custom Illustrations Anime Style Your Pet on a Tee Vintage Collage Watercolor Vibes Ships Pan-India Premium Cotton Preview Before Print ✦ The Process STEP 01 📤 Upload Your Image Any photo works — your selfie, your dog, your bestie, a meme you love. JPG, PNG, anything goes. STEP 02 🎨 Pick a Style Choose from 6+ illustration styles — anime, watercolor, vintage, line art, grunge, and more. STEP 03 ✏️ We Make the Art Our illustrators transform your image. You get a preview to approve before we print anything. STEP 04 📦 Printed & Shipped! Premium 100% cotton, vibrant DTF printing. Shipped straight to your door in 3–5 days. ✦ What we offer 🌸 Anime / Manga Bold lines, expressive eyes, dynamic e
+
+todo.cloudish.space
+  url: https://todo.cloudish.space/
+  status: 200
+  title: Weekly Tasks
+  description: 
+
+tokens.cloudish.space
+  url: https://tokens.cloudish.space/
+  status: 200
+  title: AI API Cost Dashboard
+  description: 
+  excerpt: Redirecting to dashboard...
+
+pragya.cloudish.space
+  url: https://pragya.cloudish.space/
+  status: 404
+  title: 
+  description: 
+  headings: Error ConnectYourDomain occurred
+  excerpt: Regardless, we recommend you to update your browser.
+
+www.pragya.cloudish.space
+  url: https://www.pragya.cloudish.space/
+  status: 404
+  title: 
+  description: 
+  headings: Error ConnectYourDomain occurred
+  excerpt: Regardless, we recommend you to update your browser.

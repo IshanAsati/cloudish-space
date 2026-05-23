@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Cloudish is the company and portfolio studio of Ishan Asati."
+    />
+    <title>Cloudish — Ishan Asati</title>
+    <link rel="preconnect" href="https://avatars.githubusercontent.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-grid"></div>
+    <div class="bg-orb bg-orb--one"></div>
+    <div class="bg-orb bg-orb--two"></div>
+
+    <header class="shell hero">
+      <nav class="topbar">
+        <div class="brand">
+          <span class="brand-mark">☁</span>
+          <span>cloudish.space</span>
+        </div>
+        <div class="topbar-links">
+          <a class="ghost-link" href="#projects">Projects</a>
+          <a class="ghost-link" href="https://github.com/ishanasati" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </nav>
+
+      <section class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Cloudish · Founded by Ishan Asati</p>
+          <h1>Cloudish is the company behind these products.</h1>
+          <p class="lede">
+            Cloudish is the small company I use to ship product ideas, tools, and experiments
+            under cloudish.space.
+          </p>
+          <div class="release-note">
+            <span class="release-note__tag">Live</span>
+            <span>A simple portfolio home for the projects I run and maintain.</span>
+          </div>
+          <div class="cta-row">
+            <a class="button button--solid" href="#projects">Browse projects</a>
+            <a class="button button--ghost" href="https://github.com/ishanasati" target="_blank" rel="noreferrer">
+              View GitHub
+            </a>
+          </div>
+          <div class="hero-stats" id="hero-stats"></div>
+        </div>
+
+        <aside class="profile-card">
+          <div class="profile-card__head">
+            <img
+              class="avatar"
+              src="https://avatars.githubusercontent.com/u/147983319?v=4"
+              alt="Ishan Asati avatar"
+            />
+            <div>
+              <p class="profile-name">Ishan Asati</p>
+              <p class="profile-handle">@ishanasati</p>
+            </div>
+          </div>
+          <p class="profile-bio">
+            Break things, understand them, rebuild better.
+          </p>
+          <div class="profile-notes">
+            <span>Python first</span>
+            <span>Security minded</span>
+            <span>Self-hosted</span>
+          </div>
+          <div class="profile-caption">
+            <span>Company site, product hub, and personal portfolio.</span>
+          </div>
+        </aside>
+      </section>
+    </header>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>cloudish.space</span>
+        <span>products</span>
+        <span>experiments</span>
+        <span>study tools</span>
+        <span>cloudish.space</span>
+        <span>products</span>
+        <span>experiments</span>
+        <span>study tools</span>
+      </div>
+    </div>
+
+    <main class="shell">
+      <section class="panel panel--intro">
+        <div class="intro-copy">
+          <p class="eyebrow">About</p>
+          <h2>Built like a product company, not a gallery page.</h2>
+          <p>
+            Cloudish owns the product lineup here — web apps and experiments designed,
+            shipped, and maintained by Ishan Asati.
+          </p>
+        </div>
+        <div class="intro-grid">
+          <div class="metric">
+            <span class="metric-label">Focus</span>
+            <strong>Products and tools</strong>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Style</span>
+            <strong>Dark blue and slate</strong>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Voice</span>
+            <strong>Plain, clean, direct</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Browse the projects Cloudish owns</h2>
+        </div>
+
+        <div class="project-toolbar">
+          <label class="search">
+            <span>Search</span>
+            <input id="project-search" type="search" placeholder="Search projects" />
+          </label>
+          <div class="chips" id="category-chips"></div>
+        </div>
+
+        <div class="project-layout">
+          <div id="project-list" class="project-list"></div>
+          <aside class="project-detail" id="project-detail"></aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="shell footer">
+      <p>Cloudish by Ishan Asati.</p>
+      <p class="footer-links">
+        <a href="https://github.com/ishanasati" target="_blank" rel="noreferrer">GitHub</a>
+        <span>·</span>
+        <a href="mailto:ishan@cloudish.space">ishan@cloudish.space</a>
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

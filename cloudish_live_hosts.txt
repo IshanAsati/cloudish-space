@@ -1,0 +1,20 @@
+Live *.cloudish.space hosts found by scan:
+
+67.cloudish.space -> 500 Fastly unknown domain
+account.cloudish.space -> 200
+betterchess.cloudish.space -> 200
+blog.cloudish.space -> 200
+calendar.cloudish.space -> 200
+ishan.cloudish.space -> 200
+os.cloudish.space -> 200
+packitup.cloudish.space -> 200
+polls.cloudish.space -> 200
+property.cloudish.space -> 200
+studyflow.cloudish.space -> 200
+testshop.cloudish.space -> 200
+todo.cloudish.space -> 200
+tokens.cloudish.space -> 200
+
+Other responses:
+pragya.cloudish.space -> 404
+www.pragya.cloudish.space -> 404
